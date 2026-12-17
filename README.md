@@ -30,6 +30,8 @@ Then open **Settings -> Appearance -> Themes**, pick **Gruber Minimal**, and set
 
 - [gruber-darker-foot](https://github.com/jaborvs/gruber-darker-foot): the same palette for the foot terminal.
 - [gruber-darker-omp](https://github.com/jaborvs/gruber-darker-omp): the same palette for the omp coding agent.
+- [gruber-darker-sway](https://github.com/jaborvs/gruber-darker-sway): the same palette for sway window borders and the swaybar.
+- [gruber-darker-waybar](https://github.com/jaborvs/gruber-darker-waybar): the same palette for Waybar.
 
 ## Credits
 
